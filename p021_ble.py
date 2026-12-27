@@ -10,7 +10,7 @@ import sys
 
 from bleak import BleakClient, BleakScanner
 
-ADDRESS = "C0:50:80:E1:94:52"
+ADDRESS = "XX:XX:XX:XX:XX:XX"
 WRITE = "0000a021-0000-1000-8000-00805f9b34fb"
 NOTIFY = "0000f021-0000-1000-8000-00805f9b34fb"
 SEGMENTS = bytes(range(1, 21))  # 1-20, as the app sends
