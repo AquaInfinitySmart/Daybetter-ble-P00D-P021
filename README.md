@@ -52,7 +52,7 @@ Each packet is `A0`, command, length, payload, then a CRC16/Modbus checksum (low
 
 | Device |
 |---|---|
-`p00d_ble_emulator.ino` | DayBetter P00D |
+| `p00d_ble_emulator.ino` | DayBetter P00D |
 
 ## Setup
 
