@@ -4,8 +4,10 @@ Python scripts to control DayBetter Bluetooth LED lights from a computer, withou
 
 | Script | Device |
 |---|---|
-| `p00d_ble.py` | DayBetter P00D ("Magic Light") | #Daybetter P00D shows up as the name "Magic Light" unlike the P021 showing up as "P021_xxxx".
+| `p00d_ble.py` | DayBetter P00D ("Magic Light") | 
 | `p021_ble.py` | DayBetter P021 |
+
+Side note: Daybetter P00D shows up as the name "Magic Light" unlike the P021 showing up as "P021_xxxx".
 
 ## Setup
 
