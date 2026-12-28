@@ -48,6 +48,8 @@ Each packet is `A0`, command, length, payload, then a CRC16/Modbus checksum (low
 
 ## Acknowledgments
 
+This python script cannot use presets from the Daybetter App nor can create presets in the DIY menu.
+
 Written with help from Claude, an AI assistant made by Anthropic.
 
 This project is not affiliated with DayBetter.
