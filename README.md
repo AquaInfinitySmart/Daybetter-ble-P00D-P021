@@ -48,6 +48,25 @@ For the P021, use `p021_ble.py` with the same commands. Its `brightness` command
 
 Each packet is `A0`, command, length, payload, then a CRC16/Modbus checksum (low byte first). The script completes the light's `CCHIP` handshake before sending your command.
 
+## Emulator
+
+| Device |
+|---|---|
+`p00d_ble_emulator.ino` | DayBetter P00D |
+
+## Setup
+
+This file has only been tested on an Arduino Uno R4 Wi-Fi
+
+Install ArduinoBLE from the Arduino IDE Library manager and flash the INO on to the R4 Wi-Fi.
+
+## Usage
+
+Use the Daybetter app and pair the fake device with the R4
+
+The Arduino handles the CCHIP handshake and let's you control this fake device through Bluetooth only. 
+
+This emulator has its problems and lack of features, such as: iOS RGB commands fail to send through (Android works completely fine), scenes and custom presets come up as "unknown command" in the serial monitor, P00D is a RGBIC Striplight, yet only one segment is present. 
 ## Acknowledgments
 
 This python script cannot use presets from the Daybetter App nor can create presets in the DIY menu.
