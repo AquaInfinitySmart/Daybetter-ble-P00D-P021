@@ -67,8 +67,10 @@ Use the Daybetter app and pair the fake device with the R4
 
 The Arduino handles the CCHIP handshake and let's you control this fake device through Bluetooth only. 
 
-This emulator has its problems and lacks several features. For example, iOS RGB commands fail to send (though Android works completely fine), scenes and custom presets show up as 'unknown command' in the serial monitor, and while P00D is an RGBIC striplight, only one segment is present to configure.
 
+## Acknowledgements
+
+The emulator has its problems and lacks several features. For example, iOS RGB commands fail to send (though Android works completely fine), scenes and custom presets show up as 'unknown command' in the serial monitor, and while P00D is an RGBIC striplight, only one segment is present to configure.
 
 This python script cannot use presets from the Daybetter App nor can create presets in the DIY menu.
 
